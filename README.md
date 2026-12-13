@@ -1,7 +1,8 @@
 Software developer based in Nepal 🇳🇵🏔️
 
-Full stack (TS and all you know it)
-Linux User 🐧
+- Full stack (TS and all you know it)
+- Linux User 🐧
+
 
 Exploring and building 🌱
 
