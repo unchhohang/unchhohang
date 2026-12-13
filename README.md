@@ -3,7 +3,7 @@ Full stack (TS and all you know it)
 
 Exploring and building 🌱
 
-Check out this fist
+Check out this fish
 
 <img src="koi/koi.gif" width="256" alt="My koi" />
 
